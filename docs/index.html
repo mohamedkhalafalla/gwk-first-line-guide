@@ -1,0 +1,441 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>50 أول سطر للإيميل | Grow With Khalaf</title>
+<meta name="description" content="50 أول سطر جاهزين لإيميلات بيع خدمات B2B Sales: ملاحظة عن العميل + سؤال، متقسمين على 10 مواقف.">
+<meta property="og:type" content="article">
+<meta property="og:title" content="50 أول سطر للإيميل، جاهزين تنسخهم">
+<meta property="og:description" content="الطريقة اللي بكتب بيها أول سطر، و50 مثال على 10 مواقف.">
+<meta property="og:image" content="https://mohamedkhalafalla.github.io/gwk-first-line-guide/assets/og.png">
+<meta name="twitter:card" content="summary_large_image">
+<meta name="theme-color" content="#00273C">
+<link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+<style>
+:root {
+  --navy: #00273C;
+  --navy-2: #0A3550;
+  --cyan: #16ECED;
+  --ice: #D2FFFF;
+  --orange: #FF660F;
+  --peach: #FAD9C6;
+  --white: #FFFFFF;
+  --ink: #00273C;
+  --muted: #48606E;
+  --line: #DCE6EA;
+  --soft: #F4FAFB;
+  --radius: 16px;
+  --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
+}
+* { box-sizing: border-box; }
+html { scroll-behavior: smooth; scroll-padding-top: 84px; overflow-x: clip; }
+body {
+  margin: 0;
+  font-family: 'Cairo', system-ui, sans-serif;
+  color: var(--ink);
+  background: var(--white);
+  font-size: 18px;
+  line-height: 1.85;
+  -webkit-font-smoothing: antialiased;
+  overflow-x: clip;
+}
+a { color: inherit; }
+bdi, .en { unicode-bidi: isolate; }
+code { font-family: var(--mono); font-size: .85em; background: var(--ice); color: var(--navy); padding: 1px 7px; border-radius: 6px; direction: ltr; unicode-bidi: isolate; white-space: nowrap; }
+
+/* ---------- top bar ---------- */
+.topbar { position: sticky; top: 0; z-index: 20; background: rgba(0, 39, 60, .96); backdrop-filter: blur(8px); border-bottom: 1px solid rgba(22, 236, 237, .14); }
+.topbar .in { max-width: 1180px; margin: 0 auto; padding: 12px 20px; display: flex; align-items: center; justify-content: space-between; gap: 16px; }
+.brand { display: flex; align-items: center; gap: 10px; color: var(--white); text-decoration: none; font-weight: 900; direction: ltr; letter-spacing: .2px; }
+.brand .dot { width: 30px; height: 30px; border-radius: 9px; background: var(--cyan); color: var(--navy); display: grid; place-items: center; font-size: 15px; font-weight: 900; }
+.brand b { color: var(--cyan); }
+.btn { display: inline-flex; align-items: center; gap: 10px; border-radius: 999px; padding: 12px 26px; font-weight: 800; font-size: 17px; text-decoration: none; border: 0; cursor: pointer; font-family: inherit; transition: transform .15s ease, box-shadow .15s ease; white-space: nowrap; }
+.btn:hover { transform: translateY(-1px); }
+.btn-cyan { background: var(--cyan); color: var(--navy); box-shadow: 0 0 34px rgba(22, 236, 237, .35); }
+.btn-ghost { background: transparent; color: var(--white); border: 1.5px solid rgba(255, 255, 255, .35); }
+.btn-navy { background: var(--navy); color: var(--white); }
+.btn svg { width: 20px; height: 20px; flex: none; }
+.topbar .btn { padding: 9px 20px; font-size: 15px; }
+
+/* ---------- hero ---------- */
+.hero {
+  background:
+    radial-gradient(rgba(255, 255, 255, .07) 2px, transparent 2px) 0 0 / 44px 44px,
+    radial-gradient(circle at 8% 4%, rgba(22, 236, 237, .24) 0%, transparent 42%),
+    var(--navy);
+  color: var(--white);
+  overflow: hidden;
+}
+.hero .in { max-width: 1180px; margin: 0 auto; padding: 44px 20px 0; display: grid; grid-template-columns: 1.25fr .75fr; gap: 24px; align-items: end; }
+.crumbs { font-size: 15px; color: rgba(255, 255, 255, .6); margin-bottom: 18px; }
+.crumbs span { margin: 0 6px; }
+.eyebrow { display: inline-flex; align-items: center; gap: 8px; font-size: 14px; font-weight: 800; color: var(--cyan); letter-spacing: .5px; border: 1px solid rgba(22, 236, 237, .4); border-radius: 999px; padding: 4px 14px; }
+.hero h1 { font-size: clamp(36px, 5.4vw, 62px); line-height: 1.3; font-weight: 900; margin: 18px 0 14px; }
+.hero h1 .hl { color: var(--orange); }
+.hero .lead { font-size: clamp(18px, 2vw, 22px); color: rgba(255, 255, 255, .82); margin: 0 0 26px; max-width: 640px; }
+.hero .ctas { display: flex; flex-wrap: wrap; gap: 12px; margin-bottom: 26px; }
+.byline { display: flex; align-items: center; gap: 12px; padding-bottom: 44px; font-size: 15px; color: rgba(255, 255, 255, .7); }
+.byline .av { width: 44px; height: 44px; border-radius: 50%; background: var(--cyan); color: var(--navy); display: grid; place-items: center; font-weight: 900; font-size: 18px; }
+.byline strong { display: block; color: var(--white); font-size: 16px; }
+.facts { display: flex; flex-wrap: wrap; gap: 8px 18px; margin-top: 4px; }
+.facts span::before { content: "✓"; color: var(--cyan); font-weight: 900; margin-left: 6px; }
+.hero-art { position: relative; align-self: end; display: flex; justify-content: center; min-height: 420px; }
+.hero-art img.me { width: min(420px, 100%); display: block; filter: drop-shadow(0 0 32px rgba(22, 236, 237, .35)); position: relative; z-index: 1; }
+.logos { position: absolute; top: 18px; inset-inline: 0; display: flex; justify-content: center; align-items: center; gap: 0; direction: ltr; z-index: 2; }
+.tile { width: 76px; height: 76px; border-radius: 20px; background: var(--white); display: grid; place-items: center; box-shadow: 0 10px 30px rgba(0, 0, 0, .25); }
+.tile img { width: 62%; height: 62%; }
+.link-line { width: 74px; height: 6px; background: repeating-linear-gradient(90deg, var(--cyan) 0 12px, transparent 12px 22px); border-radius: 4px; }
+
+/* ---------- layout ---------- */
+.wrap { max-width: 1180px; margin: 0 auto; padding: 48px 20px 30px; display: grid; grid-template-columns: minmax(0, 1fr) 250px; gap: 56px; }
+article { min-width: 0; max-width: 780px; }
+aside.toc { position: sticky; top: 90px; align-self: start; font-size: 15px; line-height: 1.6; }
+.toc h4 { font-size: 13px; letter-spacing: .6px; color: var(--muted); margin: 0 0 10px; font-weight: 800; }
+.toc ol { list-style: none; margin: 0; padding: 0; border-right: 2px solid var(--line); }
+.toc li a { display: block; padding: 6px 14px; text-decoration: none; color: var(--muted); border-right: 2px solid transparent; margin-right: -2px; }
+.toc li a:hover { color: var(--navy); }
+.toc li a.on { color: var(--navy); font-weight: 800; border-right-color: var(--orange); }
+.toc-mobile { display: none; }
+
+article h2 { font-size: clamp(26px, 3.2vw, 34px); line-height: 1.4; font-weight: 900; margin: 64px 0 14px; }
+article h2:first-of-type { margin-top: 8px; }
+article h2 .n { display: inline-grid; place-items: center; width: 40px; height: 40px; border-radius: 12px; background: var(--navy); color: var(--cyan); font-size: 20px; margin-left: 10px; vertical-align: 4px; }
+article h3 { font-size: 21px; font-weight: 800; margin: 34px 0 8px; }
+article p { margin: 0 0 16px; }
+article ul { padding-right: 22px; margin: 0 0 16px; }
+article li { margin-bottom: 6px; }
+.big { font-size: 20px; }
+.hl { color: var(--orange); }
+
+/* ---------- callouts ---------- */
+.callout { border-radius: var(--radius); padding: 20px 24px; margin: 24px 0; }
+.callout .label { font-size: 13px; font-weight: 900; letter-spacing: .6px; margin-bottom: 4px; display: block; }
+.callout p:last-child { margin-bottom: 0; }
+.callout.warn { background: var(--peach); }
+.callout.warn .label { color: #B8430A; }
+.callout.tip { background: var(--ice); }
+.callout.tip .label { color: var(--navy); }
+.callout.dark { background: var(--navy); color: var(--white); }
+.callout.dark .label { color: var(--cyan); }
+
+/* ---------- tables ---------- */
+.tbl { overflow-x: auto; margin: 18px 0 26px; border: 1px solid var(--line); border-radius: var(--radius); }
+table { width: 100%; border-collapse: collapse; font-size: 16px; line-height: 1.7; }
+th { background: var(--navy); color: var(--white); text-align: right; font-weight: 800; font-size: 13px; letter-spacing: .5px; padding: 12px 16px; white-space: nowrap; }
+td { padding: 14px 16px; border-top: 1px solid var(--line); vertical-align: top; }
+tr:nth-child(even) td { background: var(--soft); }
+.agent { display: inline-block; direction: ltr; unicode-bidi: isolate; font-weight: 800; background: var(--ice); color: var(--navy); padding: 2px 10px; border-radius: 8px; white-space: nowrap; font-size: 15px; }
+.gloss { display: block; font-size: 13px; color: var(--muted); margin-top: 4px; }
+.pts { font-weight: 900; color: var(--orange); font-size: 20px; text-align: center; }
+.num { font-weight: 900; color: var(--orange); }
+.group-title { display: flex; align-items: center; gap: 10px; font-size: 19px; font-weight: 800; margin: 28px 0 0; }
+.group-title::before { content: ""; width: 10px; height: 10px; border-radius: 3px; background: var(--cyan); box-shadow: 0 0 0 4px var(--ice); }
+
+/* ---------- prompt + code ---------- */
+.prompt { border: 1.5px solid var(--navy); border-radius: var(--radius); margin: 18px 0 26px; overflow: hidden; }
+.prompt-head { display: flex; align-items: center; justify-content: space-between; gap: 10px; background: var(--navy); color: var(--white); padding: 10px 14px 10px 10px; }
+.prompt-head .t { font-weight: 800; font-size: 15px; }
+.prompt-head .t small { color: var(--cyan); font-size: 12px; letter-spacing: .6px; margin-left: 8px; }
+.copy { font-family: inherit; font-weight: 800; font-size: 14px; background: var(--cyan); color: var(--navy); border: 0; border-radius: 999px; padding: 6px 16px; cursor: pointer; display: inline-flex; align-items: center; gap: 6px; }
+.copy.done { background: var(--white); }
+.prompt pre { margin: 0; padding: 18px 20px; white-space: pre-wrap; word-break: break-word; font-family: 'Cairo', sans-serif; font-size: 16px; line-height: 1.9; background: var(--soft); unicode-bidi: plaintext; }
+.prompt pre .ph { background: var(--peach); border-radius: 5px; padding: 0 4px; font-weight: 700; }
+.code { background: #001B2A; border-radius: var(--radius); margin: 14px 0 22px; overflow: hidden; }
+.code .prompt-head { background: #00121C; }
+.code pre { margin: 0; padding: 16px 20px; color: var(--ice); font-family: var(--mono); font-size: 15px; line-height: 1.8; direction: ltr; text-align: left; overflow-x: auto; white-space: pre; }
+.code pre .c { color: #6E8C99; }
+
+/* ---------- install tabs ---------- */
+.tabs { display: flex; gap: 6px; background: var(--soft); border: 1px solid var(--line); padding: 6px; border-radius: 999px; width: fit-content; max-width: 100%; margin: 18px 0 8px; }
+.tabs button { font-family: inherit; font-size: 16px; font-weight: 800; border: 0; background: transparent; color: var(--muted); padding: 8px 20px; border-radius: 999px; cursor: pointer; white-space: nowrap; }
+.tabs button[aria-selected="true"] { background: var(--navy); color: var(--white); }
+.panel[hidden] { display: none; }
+.steps { counter-reset: s; list-style: none; padding: 0 !important; margin: 18px 0 !important; }
+.steps > li { counter-increment: s; position: relative; padding: 2px 52px 14px 0; margin: 0 !important; }
+.steps > li::before { content: counter(s); position: absolute; right: 0; top: 0; width: 36px; height: 36px; border-radius: 50%; background: var(--ice); color: var(--navy); font-weight: 900; display: grid; place-items: center; font-size: 17px; }
+.steps > li:not(:last-child)::after { content: ""; position: absolute; right: 17px; top: 40px; bottom: 4px; width: 2px; background: var(--line); }
+.download { display: flex; flex-wrap: wrap; align-items: center; gap: 14px 20px; background: var(--navy); color: var(--white); border-radius: var(--radius); padding: 20px 24px; margin: 20px 0; }
+.download .meta { font-size: 15px; color: rgba(255, 255, 255, .72); line-height: 1.6; }
+.download .meta strong { color: var(--white); font-size: 17px; display: block; direction: ltr; text-align: right; }
+
+/* ---------- agents cards ---------- */
+.cards { display: grid; grid-template-columns: repeat(auto-fill, minmax(220px, 1fr)); gap: 12px; margin: 18px 0; }
+.card { border: 1px solid var(--line); border-radius: 14px; padding: 16px 18px; background: var(--white); }
+.card .agent { margin-bottom: 6px; }
+a.card { display: block; text-decoration: none; color: inherit; transition: border-color .15s ease; }
+a.card:hover { border-color: var(--navy); }
+.card p { margin: 0; font-size: 15.5px; line-height: 1.75; color: #1D3B4B; }
+
+/* ---------- footer ---------- */
+.end {
+  background:
+    radial-gradient(rgba(255, 255, 255, .07) 2px, transparent 2px) 0 0 / 44px 44px,
+    radial-gradient(circle at 92% 0%, rgba(22, 236, 237, .22) 0%, transparent 40%),
+    var(--navy);
+  color: var(--white); margin-top: 40px;
+}
+.end .in { max-width: 1180px; margin: 0 auto; padding: 56px 20px; display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 24px; }
+.end h3 { font-size: clamp(26px, 3vw, 34px); font-weight: 900; margin: 0 0 6px; line-height: 1.4; }
+.end p { margin: 0; color: rgba(255, 255, 255, .75); }
+.end .row { display: flex; flex-wrap: wrap; gap: 12px; }
+.foot { text-align: center; font-size: 14px; color: rgba(255, 255, 255, .55); padding: 18px 20px 26px; border-top: 1px solid rgba(255, 255, 255, .08); direction: ltr; }
+
+/* ---------- responsive ---------- */
+@media (max-width: 960px) {
+  .wrap { grid-template-columns: 1fr; gap: 0; padding-top: 28px; }
+  aside.toc { display: none; }
+  .toc-mobile { display: block; border: 1px solid var(--line); border-radius: var(--radius); padding: 4px 18px; margin-bottom: 26px; background: var(--soft); }
+  .toc-mobile summary { cursor: pointer; font-weight: 800; padding: 10px 0; }
+  .toc-mobile ol { margin: 0 0 12px; padding-right: 22px; font-size: 16px; line-height: 1.9; }
+  .toc-mobile a { text-decoration: none; color: var(--navy); }
+  .hero .in { grid-template-columns: 1fr; padding-top: 28px; }
+  .hero-art { min-height: 0; order: -1; display: none; }
+  .byline { padding-bottom: 36px; }
+}
+/* On phones every table row becomes a card, so nothing scrolls sideways. */
+@media (max-width: 640px) {
+  .tbl { border: 0; border-radius: 0; overflow: visible; }
+  .tbl table, .tbl tbody, .tbl tr, .tbl td { display: block; width: 100%; }
+  .tbl thead { display: none; }
+  .tbl tr { border: 1px solid var(--line); border-radius: 14px; padding: 12px 16px; margin-bottom: 10px; background: var(--white) !important; }
+  .tbl tr td { background: none !important; border: 0; padding: 3px 0; }
+  .tbl td:first-child { font-weight: 700; }
+  .tbl td[data-l]:not(:first-child):not(:nth-child(2))::before { content: attr(data-l) ": "; color: var(--muted); font-size: 13px; font-weight: 800; }
+  .tbl td.pts { display: inline-block; width: auto; font-size: 17px; text-align: right; }
+  .tbl td.pts::after { content: " نقطة"; font-size: 13px; color: var(--muted); }
+  .tbl tr:has(td.pts) td:first-child { display: inline-block; width: auto; margin-left: 10px; }
+  .gloss { display: inline; margin: 0 8px 0 0; }
+}
+@media (max-width: 560px) {
+  body { font-size: 17px; }
+  .topbar .btn { display: none; }
+  .hero .ctas .btn { width: 100%; justify-content: center; }
+  .callout { padding: 16px 18px; }
+  td, th { padding: 11px 12px; }
+  table { font-size: 15px; }
+  .tabs { width: 100%; }
+  .tabs button { flex: 1; padding: 8px 10px; font-size: 15px; }
+  .steps > li { padding-right: 46px; }
+}
+
+
+
+/* ---------- this page ---------- */
+.hero-art { align-self: center; min-height: 0; padding-bottom: 44px; flex-direction: column; align-items: center; gap: 18px; }
+.demo { width: min(420px, 100%); display: flex; flex-direction: column; gap: 12px; }
+.demo div { border-radius: 18px; padding: 14px 18px; font-weight: 800; font-size: 17px; line-height: 1.6; }
+.demo .b { background: var(--white); color: var(--navy); opacity: .75; }
+.demo .b s { text-decoration-color: var(--orange); text-decoration-thickness: 3px; }
+.demo .g { background: var(--navy-2); color: var(--white); border: 2px solid var(--cyan); box-shadow: 0 0 30px rgba(22, 236, 237, .25); font-size: 19px; }
+.demo .g span, .line .q { color: var(--orange); }
+.demo i { font-style: normal; display: block; font-size: 12px; letter-spacing: .6px; margin-bottom: 2px; }
+.demo .b i { color: #B8430A; }
+.demo .g i { color: var(--cyan); }
+.formula { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; margin: 18px 0 24px; }
+.formula div { border-radius: 14px; padding: 14px 16px; background: var(--soft); border: 1px solid var(--line); }
+.formula b { display: block; font-size: 13px; color: var(--muted); letter-spacing: .4px; }
+.formula span { font-weight: 900; font-size: 18px; }
+.formula div:last-child { background: var(--navy); color: var(--white); border-color: var(--navy); }
+.formula div:last-child b { color: var(--cyan); }
+.where { color: var(--muted); font-size: 16px; margin-top: -6px; }
+.lines { display: flex; flex-direction: column; gap: 10px; margin: 14px 0 10px; }
+.line { display: flex; align-items: center; gap: 14px; border: 1px solid var(--line); border-radius: 14px; padding: 12px 14px 12px 12px; background: var(--white); }
+.line:hover { border-color: var(--navy); }
+.line .num { flex: none; width: 34px; height: 34px; border-radius: 10px; background: var(--ice); color: var(--navy); font-weight: 900; display: grid; place-items: center; font-size: 15px; }
+.line p { margin: 0; flex: 1; font-weight: 700; font-size: 17.5px; line-height: 1.8; }
+.line .copy { flex: none; }
+.line .ph, .formula .ph { background: var(--peach); border-radius: 5px; padding: 0 4px; font-weight: 700; color: var(--navy); }
+@media (max-width: 640px) { .formula { grid-template-columns: 1fr; } .line { flex-wrap: wrap; } .line .copy { margin-inline-start: 48px; } }
+</style>
+</head>
+<body>
+
+<header class="topbar">
+  <div class="in">
+    <a class="brand" href="#top"><span class="dot">G</span><span>Grow With <b>Khalaf</b></span></a>
+    <a class="btn btn-cyan" href="#hiring">الأمثلة</a>
+  </div>
+</header>
+
+<section class="hero" id="top">
+  <div class="in">
+    <div>
+      <div class="crumbs">موارد<span>/</span>Cold Email<span>/</span>أول سطر</div>
+      <span class="eyebrow">50 مثال جاهزين تنسخهم</span>
+      <h1><span class="hl">أول سطر</span> في الإيميل</h1>
+      <p class="lead">أول سطر هو اللي بيقرر العميل هيكمل قراية ولا هيمسح. دي الطريقة اللي بكتب بيها أول سطر عشان أبيع خدمات <bdi>B2B Sales</bdi>، و50 مثال متقسمين على 10 مواقف بتشوفها عند أي شركة.</p>
+      <div class="ctas">
+        <a class="btn btn-cyan" href="#how">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m13 6 6 6-6 6"/></svg>
+          الطريقة الأول
+        </a>
+        <a class="btn btn-ghost" href="#hiring">روح للأمثلة على طول</a>
+      </div>
+      <div class="byline">
+        <div class="av">K</div>
+        <div>
+          <strong>من Grow With Khalaf</strong>
+          <div class="facts"><span>50 سطر</span><span>10 مواقف</span><span>زرار نسخ لكل سطر</span></div>
+        </div>
+      </div>
+    </div>
+    <div class="hero-art" aria-hidden="true">
+      <div class="demo">
+        <div class="b"><i>سيء</i><s>«أتمنى تكون بخير»</s></div>
+        <div class="b"><i>سيء</i><s>«إحنا شركة رائدة في مجالنا»</s></div>
+        <div class="g"><i>ممتاز</i>«شفت إنكم بتعيّنوا 3 سيلز… <span>بس تفتكروا هيكلّموا مين؟</span>»</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<div class="wrap">
+  <article>
+
+    <details class="toc-mobile">
+      <summary>في الصفحة دي</summary>
+      <ol data-toc></ol>
+    </details>
+
+    <h2 id="how">الطريقة في سطر واحد</h2>
+    <p class="big">السطر السيء بيتكلم <b>عنك</b>. السطر الممتاز بيسأل العميل عن <b>حاجة انت شايفها عنده دلوقتي</b>.</p>
+    <div class="formula">
+      <div><b>1 · الملاحظة</b><span>حاجة حصلت عنده</span></div>
+      <div><b>2 · الجملة</b><span>«شفت إنكم…»</span></div>
+      <div><b>3 · السؤال</b><span>عن اللي هيحصل بعدها</span></div>
+    </div>
+    <ol class="steps">
+      <li>دوّر على حاجة حصلت عند الشركة دلوقتي: بيعيّنوا، فتحوا فرع، نزّلوا منتج، كتبوا بوست، أو منافسهم سبقهم في حاجة.</li>
+      <li>قولها في نص سطر، بكلامك: «شفت إنكم…» أو «مبروك على…».</li>
+      <li>كمّل بسؤال عن اللي هيحصل بعدها، والسؤال يكون عن مشكلة انت بتحلها. كده الرد هيوصلك للكلام عن خدمتك.</li>
+    </ol>
+
+    <h3>امسح الجمل دي من أول سطر</h3>
+    <ul class="chips"><li>«أتمنى تكون بخير»</li><li>«إحنا شركة رائدة في مجالنا»</li><li>«أنا اسمي محمد، من شركة كذا»</li><li>«عندنا عرض خاص ليكم»</li><li>«بنقدم أفضل الحلول»</li><li>«حابب أعرّفك بخدماتنا»</li></ul>
+
+    <div class="callout tip">
+      <span class="label">قبل ما تنسخ</span>
+      <p>غيّر اللي بين الأقواس (اللون الفاتح) لحاجة حقيقية شفتها عند الشركة. سطر بملاحظة غلط أسوأ من «أتمنى تكون بخير». ولو خدمتك مش <bdi>B2B Sales</bdi>، سيب الملاحظة زي ما هي وغيّر السؤال لمشكلة انت بتحلها.</p>
+    </div>
+
+    <h2 id="hiring">بيعيّنوا سيلز</h2>
+    <p class="where"><b>تلاقيها فين:</b> LinkedIn Jobs، Wuzzuf، صفحة الوظايف على موقعهم</p>
+    <div class="lines"><div class="line"><span class="num">1</span><p>«شفت إنكم بتعيّنوا 3 سيلز… <span class="q">بس تفتكروا هيكلّموا مين أول أسبوع؟</span>»</p><button class="copy" data-text="شفت إنكم بتعيّنوا 3 سيلز… بس تفتكروا هيكلّموا مين أول أسبوع؟">انسخ</button></div><div class="line"><span class="num">2</span><p>«إعلان الـ Sales Manager عندكم بقاله شهر… <span class="q">لحد ما حد يمسك، مين ماسك التارجت؟</span>»</p><button class="copy" data-text="إعلان الـ Sales Manager عندكم بقاله شهر… لحد ما حد يمسك، مين ماسك التارجت؟">انسخ</button></div><div class="line"><span class="num">3</span><p>«شفت إنكم بتدوّروا على Telesales… <span class="q">الليستة اللي هيتصلوا عليها جاهزة؟</span>»</p><button class="copy" data-text="شفت إنكم بتدوّروا على Telesales… الليستة اللي هيتصلوا عليها جاهزة؟">انسخ</button></div><div class="line"><span class="num">4</span><p>«مبروك على التعيينات الجديدة في السيلز… <span class="q">هيبدأوا بعملا قدام ولا جداد؟</span>»</p><button class="copy" data-text="مبروك على التعيينات الجديدة في السيلز… هيبدأوا بعملا قدام ولا جداد؟">انسخ</button></div><div class="line"><span class="num">5</span><p>«شفت وظيفة Business Development عندكم… <span class="q">هيجيب الليدز منين؟</span>»</p><button class="copy" data-text="شفت وظيفة Business Development عندكم… هيجيب الليدز منين؟">انسخ</button></div></div>
+    <h2 id="expansion">فرع أو سوق جديد</h2>
+    <p class="where"><b>تلاقيها فين:</b> بوستات الشركة، الأخبار، LinkedIn بتاع المدير</p>
+    <div class="lines"><div class="line"><span class="num">6</span><p>«مبروك على الفرع الجديد… <span class="q">مين هيجيبله عملا؟</span>»</p><button class="copy" data-text="مبروك على الفرع الجديد… مين هيجيبله عملا؟">انسخ</button></div><div class="line"><span class="num">7</span><p>«شفت إنكم فتحتوا مكتب في <span class="ph">[مدينة]</span>… <span class="q">أول 10 عملا هناك هتوصلولهم إزاي؟</span>»</p><button class="copy" data-text="شفت إنكم فتحتوا مكتب في [مدينة]… أول 10 عملا هناك هتوصلولهم إزاي؟">انسخ</button></div><div class="line"><span class="num">8</span><p>«مبروك على خط الإنتاج الجديد… <span class="q">الطاقة الزيادة دي اتباعت قبل ما تتصنع؟</span>»</p><button class="copy" data-text="مبروك على خط الإنتاج الجديد… الطاقة الزيادة دي اتباعت قبل ما تتصنع؟">انسخ</button></div><div class="line"><span class="num">9</span><p>«شفت إنكم بدأتوا تصدّروا لـ <span class="ph">[بلد]</span>… <span class="q">مين بيدوّرلكم على الموزعين هناك؟</span>»</p><button class="copy" data-text="شفت إنكم بدأتوا تصدّروا لـ [بلد]… مين بيدوّرلكم على الموزعين هناك؟">انسخ</button></div><div class="line"><span class="num">10</span><p>«شفت إنكم نقلتوا لمكتب أكبر… <span class="q">التيم كبر، والعملا كبروا معاه؟</span>»</p><button class="copy" data-text="شفت إنكم نقلتوا لمكتب أكبر… التيم كبر، والعملا كبروا معاه؟">انسخ</button></div></div>
+    <h2 id="launch">منتج أو خدمة جديدة</h2>
+    <p class="where"><b>تلاقيها فين:</b> صفحة الشركة، الموقع، يوتيوب</p>
+    <div class="lines"><div class="line"><span class="num">11</span><p>«شفت المنتج الجديد اللي نزّلتوه… <span class="q">مين أول 20 شركة هتعرف عنه؟</span>»</p><button class="copy" data-text="شفت المنتج الجديد اللي نزّلتوه… مين أول 20 شركة هتعرف عنه؟">انسخ</button></div><div class="line"><span class="num">12</span><p>«مبروك على الباقة الجديدة للشركات… <span class="q">هتسوقوها لعملاكم القدام بس ولا لجداد كمان؟</span>»</p><button class="copy" data-text="مبروك على الباقة الجديدة للشركات… هتسوقوها لعملاكم القدام بس ولا لجداد كمان؟">انسخ</button></div><div class="line"><span class="num">13</span><p>«شفت إنكم بقيتوا وكلا لـ <span class="ph">[براند]</span>… <span class="q">مين هيفتح بيه السوق؟</span>»</p><button class="copy" data-text="شفت إنكم بقيتوا وكلا لـ [براند]… مين هيفتح بيه السوق؟">انسخ</button></div><div class="line"><span class="num">14</span><p>«شفت الـ Demo اللي نزّلتوه على يوتيوب… <span class="q">جاب طلبات ولا مشاهدات بس؟</span>»</p><button class="copy" data-text="شفت الـ Demo اللي نزّلتوه على يوتيوب… جاب طلبات ولا مشاهدات بس؟">انسخ</button></div><div class="line"><span class="num">15</span><p>«مبروك على إطلاق الأبلكيشن… <span class="q">الشركات هتعرف عنه منين غير السوشيال؟</span>»</p><button class="copy" data-text="مبروك على إطلاق الأبلكيشن… الشركات هتعرف عنه منين غير السوشيال؟">انسخ</button></div></div>
+    <h2 id="content">بوست أو لايف</h2>
+    <p class="where"><b>تلاقيها فين:</b> LinkedIn، فيسبوك، يوتيوب</p>
+    <div class="lines"><div class="line"><span class="num">16</span><p>«شفت البوست بتاعكم امبارح عن الأسعار… <span class="q">بس لقيتوا حل؟</span>»</p><button class="copy" data-text="شفت البوست بتاعكم امبارح عن الأسعار… بس لقيتوا حل؟">انسخ</button></div><div class="line"><span class="num">17</span><p>«قريت بوستك عن إن السوق واقف… <span class="q">لسه مستنيين العملا ييجوا؟</span>»</p><button class="copy" data-text="قريت بوستك عن إن السوق واقف… لسه مستنيين العملا ييجوا؟">انسخ</button></div><div class="line"><span class="num">18</span><p>«شفت اللايف بتاعك عن <span class="ph">[موضوع]</span>… <span class="q">حد من اللي حضروا كلّمكم بعدها؟</span>»</p><button class="copy" data-text="شفت اللايف بتاعك عن [موضوع]… حد من اللي حضروا كلّمكم بعدها؟">انسخ</button></div><div class="line"><span class="num">19</span><p>«بوستك عن التحصيل المتأخر جاب كومنتات كتير… <span class="q">بتكلّموا مين من اللي علّقوا؟</span>»</p><button class="copy" data-text="بوستك عن التحصيل المتأخر جاب كومنتات كتير… بتكلّموا مين من اللي علّقوا؟">انسخ</button></div><div class="line"><span class="num">20</span><p>«شفت إنك كتبت إن أصعب حاجة الـ Follow up… <span class="q">مين عندكم ماسكه دلوقتي؟</span>»</p><button class="copy" data-text="شفت إنك كتبت إن أصعب حاجة الـ Follow up… مين عندكم ماسكه دلوقتي؟">انسخ</button></div></div>
+    <h2 id="events">معرض أو إيفنت</h2>
+    <p class="where"><b>تلاقيها فين:</b> صفحة المعرض، بوستات الشركة، LinkedIn</p>
+    <div class="lines"><div class="line"><span class="num">21</span><p>«شفت إنكم كنتوا في معرض <span class="ph">[اسم المعرض]</span>… <span class="q">الكروت اللي اتجمعت، حد كلّمها لحد دلوقتي؟</span>»</p><button class="copy" data-text="شفت إنكم كنتوا في معرض [اسم المعرض]… الكروت اللي اتجمعت، حد كلّمها لحد دلوقتي؟">انسخ</button></div><div class="line"><span class="num">22</span><p>«شفت البوث بتاعكم في <span class="ph">[المعرض]</span>… <span class="q">كام ميتينج طلع منه فعلًا؟</span>»</p><button class="copy" data-text="شفت البوث بتاعكم في [المعرض]… كام ميتينج طلع منه فعلًا؟">انسخ</button></div><div class="line"><span class="num">23</span><p>«شفت إنكم مشاركين في <span class="ph">[المعرض]</span> الشهر الجاي… <span class="q">الميتينجات هناك محجوزة من دلوقتي؟</span>»</p><button class="copy" data-text="شفت إنكم مشاركين في [المعرض] الشهر الجاي… الميتينجات هناك محجوزة من دلوقتي؟">انسخ</button></div><div class="line"><span class="num">24</span><p>«شفت إنك اتكلمت في <span class="ph">[المؤتمر]</span> امبارح… <span class="q">اللي سمعوك هيعرفوا يوصلولك إزاي؟</span>»</p><button class="copy" data-text="شفت إنك اتكلمت في [المؤتمر] امبارح… اللي سمعوك هيعرفوا يوصلولك إزاي؟">انسخ</button></div><div class="line"><span class="num">25</span><p>«شفت إنكم عاملين ويبينار الأسبوع الجاي… <span class="q">مين هيكلّم اللي سجّلوا ومحضروش؟</span>»</p><button class="copy" data-text="شفت إنكم عاملين ويبينار الأسبوع الجاي… مين هيكلّم اللي سجّلوا ومحضروش؟">انسخ</button></div></div>
+    <h2 id="role">مدير جديد</h2>
+    <p class="where"><b>تلاقيها فين:</b> LinkedIn (تغيير الوظيفة أو الترقية)</p>
+    <div class="lines"><div class="line"><span class="num">26</span><p>«مبروك على منصب مدير المبيعات… <span class="q">أول 90 يوم ناوي تبدأ بإيه؟</span>»</p><button class="copy" data-text="مبروك على منصب مدير المبيعات… أول 90 يوم ناوي تبدأ بإيه؟">انسخ</button></div><div class="line"><span class="num">27</span><p>«مبروك على الترقية… <span class="q">التارجت الجديد اتحدد ولا لسه؟</span>»</p><button class="copy" data-text="مبروك على الترقية… التارجت الجديد اتحدد ولا لسه؟">انسخ</button></div><div class="line"><span class="num">28</span><p>«شفت إنك مسكت الـ Business Development… <span class="q">ورثت Pipeline ولا هتبنيه من الأول؟</span>»</p><button class="copy" data-text="شفت إنك مسكت الـ Business Development… ورثت Pipeline ولا هتبنيه من الأول؟">انسخ</button></div><div class="line"><span class="num">29</span><p>«مبروك على الشغل الجديد… <span class="q">الشركة عندها عملا كفاية ولا ده دورك؟</span>»</p><button class="copy" data-text="مبروك على الشغل الجديد… الشركة عندها عملا كفاية ولا ده دورك؟">انسخ</button></div><div class="line"><span class="num">30</span><p>«شفت إن الشركة جابت CEO جديد… <span class="q">الخطة الجديدة فيها نمو في المبيعات؟</span>»</p><button class="copy" data-text="شفت إن الشركة جابت CEO جديد… الخطة الجديدة فيها نمو في المبيعات؟">انسخ</button></div></div>
+    <h2 id="competitors">المنافسين</h2>
+    <p class="where"><b>تلاقيها فين:</b> مواقع المنافسين، إعلاناتهم، LinkedIn</p>
+    <div class="lines"><div class="line"><span class="num">31</span><p>«منافسك بيرد على العملا في ساعة… <span class="q">انتو بتاخدوا قد إيه؟</span>»</p><button class="copy" data-text="منافسك بيرد على العملا في ساعة… انتو بتاخدوا قد إيه؟">انسخ</button></div><div class="line"><span class="num">32</span><p>«شفت إن <span class="ph">[منافس]</span> بقى بيكلّم مديرين المشتريات على LinkedIn كل يوم… <span class="q">انتو لسه مستنيين العملا ييجوا؟</span>»</p><button class="copy" data-text="شفت إن [منافس] بقى بيكلّم مديرين المشتريات على LinkedIn كل يوم… انتو لسه مستنيين العملا ييجوا؟">انسخ</button></div><div class="line"><span class="num">33</span><p>«منافسينكم بقوا بيبعتوا عرض السعر في نفس اليوم… <span class="q">عندكم بياخد كام يوم؟</span>»</p><button class="copy" data-text="منافسينكم بقوا بيبعتوا عرض السعر في نفس اليوم… عندكم بياخد كام يوم؟">انسخ</button></div><div class="line"><span class="num">34</span><p>«شفت إن <span class="ph">[منافس]</span> كسب مناقصة <span class="ph">[جهة]</span>… <span class="q">كنتوا تعرفوا عنها قبلها؟</span>»</p><button class="copy" data-text="شفت إن [منافس] كسب مناقصة [جهة]… كنتوا تعرفوا عنها قبلها؟">انسخ</button></div><div class="line"><span class="num">35</span><p>«شفت إن <span class="ph">[منافس]</span> فتح فرع جنبكم في <span class="ph">[منطقة]</span>… <span class="q">هتحافظوا على عملا المنطقة إزاي؟</span>»</p><button class="copy" data-text="شفت إن [منافس] فتح فرع جنبكم في [منطقة]… هتحافظوا على عملا المنطقة إزاي؟">انسخ</button></div></div>
+    <h2 id="ads">إعلانات شغالة</h2>
+    <p class="where"><b>تلاقيها فين:</b> Meta Ad Library، إعلانات LinkedIn وجوجل</p>
+    <div class="lines"><div class="line"><span class="num">36</span><p>«شفت إعلانكم على فيسبوك… <span class="q">الليدز اللي بتيجي منه بتبقى شركات ولا أفراد؟</span>»</p><button class="copy" data-text="شفت إعلانكم على فيسبوك… الليدز اللي بتيجي منه بتبقى شركات ولا أفراد؟">انسخ</button></div><div class="line"><span class="num">37</span><p>«إعلانكم على LinkedIn شغال بقاله شهرين… <span class="q">كام ميتينج طلع منه؟</span>»</p><button class="copy" data-text="إعلانكم على LinkedIn شغال بقاله شهرين… كام ميتينج طلع منه؟">انسخ</button></div><div class="line"><span class="num">38</span><p>«شفت إنكم بتعلنوا على جوجل بكلمة <span class="ph">[كلمة]</span>… <span class="q">حد بيرد على الفورم في نفس اليوم؟</span>»</p><button class="copy" data-text="شفت إنكم بتعلنوا على جوجل بكلمة [كلمة]… حد بيرد على الفورم في نفس اليوم؟">انسخ</button></div><div class="line"><span class="num">39</span><p>«إعلانكم الجديد بيقول «اطلب عرض سعر»… <span class="q">كام واحد طلب فعلًا؟</span>»</p><button class="copy" data-text="إعلانكم الجديد بيقول «اطلب عرض سعر»… كام واحد طلب فعلًا؟">انسخ</button></div><div class="line"><span class="num">40</span><p>«شفت إنكم وقفتوا الإعلانات الشهر ده… <span class="q">العملا الجداد جايين منين دلوقتي؟</span>»</p><button class="copy" data-text="شفت إنكم وقفتوا الإعلانات الشهر ده… العملا الجداد جايين منين دلوقتي؟">انسخ</button></div></div>
+    <h2 id="response">الموقع وسرعة الرد</h2>
+    <p class="where"><b>تلاقيها فين:</b> جرّب بنفسك: الفورم، الواتساب، التليفون</p>
+    <div class="lines"><div class="line"><span class="num">41</span><p>«بعت طلب عرض سعر من موقعكم الأسبوع اللي فات… <span class="q">ومحدش ردّ لحد دلوقتي. ده بيحصل مع العملا كمان؟</span>»</p><button class="copy" data-text="بعت طلب عرض سعر من موقعكم الأسبوع اللي فات… ومحدش ردّ لحد دلوقتي. ده بيحصل مع العملا كمان؟">انسخ</button></div><div class="line"><span class="num">42</span><p>«شفت إن الموقع فيه فورم «تواصل معانا» بس… <span class="q">مين بيرد عليه؟</span>»</p><button class="copy" data-text="شفت إن الموقع فيه فورم «تواصل معانا» بس… مين بيرد عليه؟">انسخ</button></div><div class="line"><span class="num">43</span><p>«كلّمتكم على الواتساب الساعة 6… <span class="q">والرد جه تاني يوم. العملا الجداد بيستنوا؟</span>»</p><button class="copy" data-text="كلّمتكم على الواتساب الساعة 6… والرد جه تاني يوم. العملا الجداد بيستنوا؟">انسخ</button></div><div class="line"><span class="num">44</span><p>«شفت إن الموقع الجديد نزل… <span class="q">الزيارات اللي جاية بتتحول لمكالمات؟</span>»</p><button class="copy" data-text="شفت إن الموقع الجديد نزل… الزيارات اللي جاية بتتحول لمكالمات؟">انسخ</button></div><div class="line"><span class="num">45</span><p>«صفحة الأسعار عندكم مكتوب فيها «تواصل معانا»… <span class="q">كام واحد بيكمّل لحد المكالمة؟</span>»</p><button class="copy" data-text="صفحة الأسعار عندكم مكتوب فيها «تواصل معانا»… كام واحد بيكمّل لحد المكالمة؟">انسخ</button></div></div>
+    <h2 id="timing">المواسم والميزانية</h2>
+    <p class="where"><b>تلاقيها فين:</b> التقويم: بداية السنة، رمضان، آخر الربع</p>
+    <div class="lines"><div class="line"><span class="num">46</span><p>«بداية السنة المالية قرّبت… <span class="q">ميزانية المبيعات رايحة لتيم أكبر ولا لأدوات؟</span>»</p><button class="copy" data-text="بداية السنة المالية قرّبت… ميزانية المبيعات رايحة لتيم أكبر ولا لأدوات؟">انسخ</button></div><div class="line"><span class="num">47</span><p>«رمضان بعد شهرين… <span class="q">الطلبات عندكم بتقل فيه ولا بتزيد؟</span>»</p><button class="copy" data-text="رمضان بعد شهرين… الطلبات عندكم بتقل فيه ولا بتزيد؟">انسخ</button></div><div class="line"><span class="num">48</span><p>«آخر الربع خلاص… <span class="q">التارجت اتقفل ولا لسه في فجوة؟</span>»</p><button class="copy" data-text="آخر الربع خلاص… التارجت اتقفل ولا لسه في فجوة؟">انسخ</button></div><div class="line"><span class="num">49</span><p>«الصيف بيهدّي السوق عند ناس كتير… <span class="q">بتعملوا إيه عشان الـ Pipeline ميقفش؟</span>»</p><button class="copy" data-text="الصيف بيهدّي السوق عند ناس كتير… بتعملوا إيه عشان الـ Pipeline ميقفش؟">انسخ</button></div><div class="line"><span class="num">50</span><p>«الدولار اتحرك تاني… <span class="q">عملاكم بيأجلوا القرار ولا بيستعجلوا يشتروا؟</span>»</p><button class="copy" data-text="الدولار اتحرك تاني… عملاكم بيأجلوا القرار ولا بيستعجلوا يشتروا؟">انسخ</button></div></div>
+
+    <div class="callout dark">
+      <span class="label">بعد أول سطر</span>
+      <p>سطر واحد يربط السؤال بخدمتك، وسطر فيه دليل (عميل زيه وصل لإيه)، وطلب صغير زي «أبعتلك فيديو دقيقتين؟» بدل «نعمل ميتينج ساعة؟».</p>
+    </div>
+
+  </article>
+
+  <aside class="toc">
+    <h4>في الصفحة دي</h4>
+    <ol data-toc></ol>
+  </aside>
+</div>
+
+<section class="end">
+  <div class="in">
+    <div>
+      <h3>أول سطر جاهز، فاضل الإيميل كله</h3>
+      <p>العنوان، والعرض، والدليل، والطلب، والمتابعة، كل حاجة في دليل لوحدها.</p>
+    </div>
+    <div class="row">
+      <a class="btn btn-cyan" href="https://mohamedkhalafalla.github.io/gwk-cold-email-copy/">دليل كتابة الـ&nbsp;cold email</a>
+      <a class="btn btn-ghost" href="https://mohamedkhalafalla.github.io/gwk-scrapegraph-guide/">ليستة عملاء كل أسبوع</a>
+    </div>
+  </div>
+  <div class="foot">Guide © 2026 Grow With Khalaf · Examples are templates: replace the bracketed parts with something real</div>
+</section>
+
+<script>
+// Table of contents, built from the h2s so the two copies never drift.
+const heads = [...document.querySelectorAll('article h2[id]')];
+document.querySelectorAll('[data-toc]').forEach(list => {
+  heads.forEach(h => {
+    const li = document.createElement('li');
+    const a = document.createElement('a');
+    a.href = '#' + h.id;
+    a.textContent = h.textContent.trim();
+    li.appendChild(a);
+    list.appendChild(li);
+  });
+});
+const tocLinks = [...document.querySelectorAll('aside.toc a')];
+const spy = new IntersectionObserver(entries => {
+  entries.forEach(e => {
+    if (!e.isIntersecting) return;
+    tocLinks.forEach(a => a.classList.toggle('on', a.getAttribute('href') === '#' + e.target.id));
+  });
+}, {rootMargin: '-90px 0px -70% 0px'});
+heads.forEach(h => spy.observe(h));
+
+// Label each cell with its column header, for the stacked phone layout.
+document.querySelectorAll('.tbl table').forEach(t => {
+  const labels = [...t.querySelectorAll('thead th')].map(th => th.textContent);
+  t.querySelectorAll('tbody tr').forEach(tr => [...tr.children].forEach((td, i) => td.dataset.l = labels[i]));
+});
+
+// Install tabs.
+const tabs = [...document.querySelectorAll('[role="tab"]')];
+tabs.forEach(t => t.addEventListener('click', () => {
+  tabs.forEach(x => {
+    const on = x === t;
+    x.setAttribute('aria-selected', on);
+    document.getElementById(x.getAttribute('aria-controls')).hidden = !on;
+  });
+}));
+
+// Copy buttons copy the plain text of the block below them (rule tags left out).
+document.querySelectorAll('.copy').forEach(b => b.addEventListener('click', async () => {
+  let text = b.dataset.text;
+  if (!text) {
+    const box = b.closest('.prompt, .code, .email');
+    const src = box.querySelector('pre, .body').cloneNode(true);
+    src.querySelectorAll('.tag').forEach(t => t.remove());
+    text = src.matches('pre') ? src.innerText : [...src.querySelectorAll('p')].map(p => p.textContent.trim()).join('\n\n');
+  }
+  try {
+    await navigator.clipboard.writeText(text);
+  } catch {
+    const ta = Object.assign(document.createElement('textarea'), {value: text});
+    document.body.appendChild(ta); ta.select(); document.execCommand('copy'); ta.remove();
+  }
+  b.textContent = 'اتنسخ ✓'; b.classList.add('done');
+  setTimeout(() => { b.textContent = 'انسخ'; b.classList.remove('done'); }, 1600);
+}));
+</script>
+</body>
+</html>
